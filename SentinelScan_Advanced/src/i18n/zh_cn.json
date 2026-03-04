@@ -1,0 +1,22 @@
+{
+    "app_title": "SentinelScan Advanced - 赛博朋克版",
+    "scan_btn": "启动扫描",
+    "export_btn": "导出数据",
+    "target_label": "目标系统:",
+    "console_title": "系统日志",
+    "results_title": "漏洞矩阵",
+    "ai_panel_title": "神经诊断系统",
+    "tab_defense": "🛡️ 防御专家",
+    "tab_offense": "⚔️ 攻击矩阵",
+    "col_url": "目标 URL",
+    "col_param": "参数",
+    "col_type": "反射类型",
+    "col_waf": "WAF 状态",
+    "col_payload": "载荷",
+    "verify_btn": "⚡ 验证",
+    "status_idle": "系统待机中...",
+    "status_scanning": "扫描进行中...",
+    "status_finished": "扫描完成。",
+    "ai_analyzing": "神经网络分析中...",
+    "lang_switch": "语言"
+}

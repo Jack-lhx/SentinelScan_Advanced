@@ -1,0 +1,22 @@
+{
+    "app_title": "SentinelScan Advanced - Cyberpunk Edition",
+    "scan_btn": "INITIATE SCAN",
+    "export_btn": "EXPORT DATA",
+    "target_label": "TARGET SYSTEM:",
+    "console_title": "SYSTEM LOG",
+    "results_title": "VULNERABILITY MATRIX",
+    "ai_panel_title": "NEURAL DIAGNOSTICS",
+    "tab_defense": "🛡️ MITIGATION",
+    "tab_offense": "⚔️ OFFENSIVE",
+    "col_url": "TARGET URL",
+    "col_param": "PARAMETER",
+    "col_type": "REFLECTION",
+    "col_waf": "WAF STATUS",
+    "col_payload": "PAYLOAD",
+    "verify_btn": "⚡ VERIFY",
+    "status_idle": "SYSTEM IDLE...",
+    "status_scanning": "SCANNING IN PROGRESS...",
+    "status_finished": "SCAN COMPLETE.",
+    "ai_analyzing": "NEURAL NETWORK ANALYZING...",
+    "lang_switch": "LANGUAGE"
+}
